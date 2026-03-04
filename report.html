@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Report - STD DBMS</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- jsPDF & AutoTable for PDF Generation -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.28/jspdf.plugin.autotable.min.js"></script>
+  <script defer src="js/report.js"></script>
+</head>
+
+<body>
+
+  <div class="layout">
+
+    <aside class="sidebar">
+      <h2 class="logo"> STD DATABASE MANAGEMENT</h2>
+      <nav>
+        <ul>
+          <li><a href="index.html">Dashboard</a></li>
+          <li><a href="students.html">Students</a></li>
+          <li><a href="attendance.html">Attendance</a></li>
+          <li class="active"><a href="report.html">Report</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <h1>Reports</h1>
+      </header>
+
+      <div class="report-container">
+        <div class="report-card">
+          <h3>Student Details Report</h3>
+          <p>Download a comprehensive roster and details of all students.</p>
+          <button class="download-btn" onclick="downloadStudentReport()">Download PDF</button>
+        </div>
+
+        <div class="report-card">
+          <h3>Attendance Report</h3>
+          <p>Generate a complete PDF log of student attendance records.</p>
+          <button class="download-btn" onclick="downloadAttendanceReport()">Download PDF</button>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+</body>
+
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Students - STD DBMS</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/app.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+  <div class="layout">
+
+    <aside class="sidebar">
+      <h2 class="logo">STD DATABASE MANAGEMENT</h2>
+      <nav>
+        <ul>
+          <li><a href="index.html">Dashboard</a></li>
+          <li class="active"><a href="students.html">Students</a></li>
+          <li><a href="attendance.html">Attendance</a></li>
+          <li><a href="report.html">Report</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <h1>Students</h1>
+        <button class="add-btn" onclick="openModal()">+ Add Student</button>
+      </header>
+
+      <section class="table-section">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Department</th>
+              <th>Attendance</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+
+          <tbody id="studentTable">
+            <!-- JS will inject rows here -->
+          </tbody>
+
+        </table>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal" id="studentModal">
+    <div class="modal-content">
+      <h2>Add Student</h2>
+      <form id="studentForm">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Department" required>
+        <button type="submit">Save Student</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+
+</html>
